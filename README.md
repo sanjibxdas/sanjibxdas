@@ -1,16 +1,18 @@
-## Hi there 👋
+```
+# Hey, I'm Sanjib 👋
+I build Android apps and AI tools: gesture control, liquid-glass UIs and automation. Based in Kolkata.
 
-<!--
-**sanjibxdas/sanjibxdas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Things I've shipped
+- **[AirScroll](https://github.com/sanjibxdas/AirScroll)**: hands-free scrolling with hand gestures (MediaPipe + Kotlin)
+- **[Streakly](https://github.com/sanjibxdas/Streakly)**: AI health OS and habit tracker for Android
+- **[GlassCalc](https://github.com/sanjibxdas/GlassCalc)**: calculator with a liquid-glass effect
+- **[Jerrygram](https://github.com/sanjibxdas/Jerrygram)**: Telegram fork with a Liquid Glass UI
 
-Here are some ideas to get you started:
+## Stack
+Kotlin · Jetpack Compose · TypeScript · MediaPipe
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Now
+Building [your current project]. Open to [freelance / collabs / a job].
+
+📫 [your email or X link]
+```
