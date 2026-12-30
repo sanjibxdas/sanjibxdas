@@ -14,5 +14,5 @@ Kotlin · Jetpack Compose · TypeScript · MediaPipe
 ## Now
 Building [your current project]. Open to [freelance / collabs / a job].
 
-📫 [your email or X link]
+📫 https://x.com/sxnjibz
 ```
